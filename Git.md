@@ -9,7 +9,7 @@ ensuit on y ajoute les lien pour push et pull
 ###pull= recuperer
 
 
-###git add remote origin lien de dl
+###git remote add origin lien de dl
 
 on met origin car s est l origin du projet (le lien que vous recupere sur ma page)
 
